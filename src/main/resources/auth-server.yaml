@@ -1,0 +1,8 @@
+isepat:
+  dev:
+    contact:
+      prenom: ndiaya
+    auth:
+     pwd:
+       minlenght: 5
+       maxlenght: 5

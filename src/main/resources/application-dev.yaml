@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: isep-config-server
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: C:\Users\tall\Downloads\isep-conf-server

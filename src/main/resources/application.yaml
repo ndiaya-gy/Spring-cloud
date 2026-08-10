@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: isep-conf-server
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/ndiaya-gy/Spring-cloud.git
+          default-label: main
+          clone-on-start: true
+  profiles:
+    active: dev
+server:
+  port: 8888
